@@ -1,6 +1,6 @@
 const EmployeeStatistics = require('./EmployeeStatistics');
 
-// Adathalmazok
+
 const hospital = [
   { name: "Dr. Kovács Péter",    age: 52, salary: 850000 },
   { name: "Dr. Nagy Eszter",     age: 38, salary: 920000 },
@@ -25,7 +25,7 @@ const restaurant = [
   { name: "Simon Attila",        age: 39, salary: 480000 },
 ];
 
-// ---- getAverageSalary ----
+
 test('getAverageSalary – kórház', () => {
   const stats = new EmployeeStatistics(hospital);
   expect(stats.getAverageSalary()).toBe(734000);
@@ -41,7 +41,7 @@ test('getAverageSalary – étterem', () => {
   expect(stats.getAverageSalary()).toBe(410000);
 });
 
-// ---- getMaxSalary ----
+
 test('getMaxSalary – kórház', () => {
   const stats = new EmployeeStatistics(hospital);
   expect(stats.getMaxSalary()).toBe(1100000);
@@ -57,7 +57,7 @@ test('getMaxSalary – étterem', () => {
   expect(stats.getMaxSalary()).toBe(560000);
 });
 
-// ---- getMinSalary ----
+
 test('getMinSalary – kórház', () => {
   const stats = new EmployeeStatistics(hospital);
   expect(stats.getMinSalary()).toBe(380000);
@@ -73,7 +73,7 @@ test('getMinSalary – étterem', () => {
   expect(stats.getMinSalary()).toBe(290000);
 });
 
-// ---- getAverageAge ----
+
 test('getAverageAge – kórház', () => {
   const stats = new EmployeeStatistics(hospital);
   expect(stats.getAverageAge()).toBe(45);
@@ -89,7 +89,7 @@ test('getAverageAge – étterem', () => {
   expect(stats.getAverageAge()).toBe(33.6);
 });
 
-// ---- getHighestPaidEmployee ----
+
 test('getHighestPaidEmployee – kórház', () => {
   const stats = new EmployeeStatistics(hospital);
   expect(stats.getHighestPaidEmployee()).toBe("Dr. Fekete Zoltán");
